@@ -1,6 +1,7 @@
 # Personal notes never belong in the repository.
 /skills/companion/memory/
 **/memory/
+**/.compact-sessions/
 **/memories_v2/
 **/.codex/
 **/.ssh/
