@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="344" viewBox="0 0 1200 344" role="img" aria-labelledby="title">
+<title id="title">Codex Companion · a little dragon on a moonlit night</title>
+<defs>
+ <linearGradient id="sky" x1="0" x2="1" y1="0" y2=".45">
+  <stop stop-color="#171839"/><stop offset=".6" stop-color="#322c63"/><stop offset="1" stop-color="#675393"/>
+ </linearGradient>
+ <linearGradient id="ice" x1=".2" y1=".2" x2=".8" y2="1">
+  <stop stop-color="#fffdfd"/><stop offset="1" stop-color="#ded8fb"/>
+ </linearGradient>
+ <clipPath id="edge"><rect width="1200" height="344" rx="24"/></clipPath>
+ <path id="star" d="M0-11Q1-1 9 0Q1 1 0 11Q-1 1-9 0Q-1-1 0-11" fill="#ffeed0"/>
+ <path id="hill" d="M0 288 Q179 245 354 306 T740 301 T1200 257 V344 H0Z" />
+ <g id="horn" stroke="#352b59" stroke-width="5" stroke-linejoin="round">
+  <path d="M849 141 Q810 80 861 35 Q851 80 897 109Z" fill="url(#ice)"/>
+  <path d="M842 76Q851 70 866 73M837 99Q850 90 874 92" stroke="#a496cc" stroke-width="4" fill="none"/>
+ </g>
+ <g id="wing" stroke="#352b59" stroke-width="5" stroke-linejoin="round">
+  <path d="M840 220Q769 160 752 225L731 281Q758 249 778 277Q796 246 825 274Z" fill="#bcaaee"/>
+  <path d="M777 275Q774 212 810 205" fill="none" stroke="#8d79c2" stroke-width="4"/>
+ </g>
+</defs>
+<g clip-path="url(#edge)">
+ <rect width="1200" height="344" fill="url(#sky)"/>
+ <circle cx="936" cy="207" r="171" fill="#ffefd6" opacity=".08"/>
+ <circle cx="936" cy="207" r="152" fill="#fff3d7"/>
+ <g opacity=".58" fill="none" stroke="#d7bfee"><path d="M-40 44Q492 295 1220 -40" opacity=".28"/><path d="M522 344Q939 -90 1240 151" opacity=".35"/></g>
+ <g fill="#f8d3ed">
+  <circle cx="215" cy="40" r="2"/><circle cx="624" cy="80" r="3"/><circle cx="1121" cy="156" r="3"/><circle cx="644" cy="230" r="2"/><circle cx="1087" cy="22" r="2"/><circle cx="429" cy="275" r="2"/><circle cx="681" cy="161" r="2"/><circle cx="401" cy="62" r="2"/>
+ </g>
+ <use href="#star" x="710" y="51"/><use href="#star" x="1142" y="77"/><use href="#star" x="1090" y="130"/><use href="#star" x="774" y="154"/><use href="#star" x="561" y="268"/>
+ <use href="#hill" fill="#4c4477"/>
+ <path d="M0 303Q231 275 449 324T820 302T1200 310V344H0Z" fill="#272344"/>
+ <g font-family="DejaVu Sans,Arial,sans-serif">
+  <text x="78" y="94" fill="#d7befa" font-size="16" font-weight="bold" letter-spacing="5">A PERSONAL CODEX SKILL</text>
+  <text x="74" y="175" fill="#ffffff" font-size="57" font-weight="bold" letter-spacing="-2.2">Codex Companion</text>
+  <text x="79" y="226" fill="#eee5ff" font-size="21">One familiar voice. A little local memory.</text>
+ </g>
+ <use href="#wing"/><use href="#wing" transform="translate(1872 0) scale(-1 1)"/>
+ <use href="#horn"/><use href="#horn" transform="translate(1872 0) scale(-1 1)"/>
+ <g stroke="#352b59" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M861 255Q791 260 811 160Q831 97 914 94Q883 52 925 47Q915 61 940 93Q1045 93 1060 176Q1083 249 1012 256L1037 309H837Z" fill="url(#ice)"/>
+  <path fill="#ffe9e5" d="M838 166L807 157L831 198Q830 247 936 259Q1037 247 1041 198L1065 157L1030 166L955 128L920 154L883 133Z"/>
+  <path fill="#fffdfd" d="M820 185Q826 107 916 108Q1035 102 1049 182Q1007 175 979 145L985 176Q950 165 939 137Q929 165 894 177L898 149Q877 173 820 185Z" stroke-width="4"/>
+  <path d="M860 187L886 190 M986 190L1012 187" fill="none" stroke-width="7"/>
+  <path d="M867 192Q874 218 882 193 M990 193Q998 218 1005 192" stroke="#7865b2" fill="#7865b2"/>
+  <path d="M926 222Q936 230 946 222" fill="none" stroke-width="4"/>
+  <path d="M917 260L936 283L955 260L936 253Z" fill="#a78cdf" stroke-width="3"/>
+ </g>
+ <g fill="#ef9fae" opacity=".65"><ellipse cx="861" cy="215" rx="14" ry="5"/><ellipse cx="1011" cy="215" rx="14" ry="5"/></g>
+ <path d="M1083 103C1054 78 1081 74 1084 87C1094 66 1109 84 1083 103" fill="#ffb9d3"/>
+ <path d="M670 307Q851 284 1200 313V344H670Z" fill="#272344"/>
+ <g fill="#f0ecff" stroke="#352b59" stroke-width="5"><ellipse cx="863" cy="296" rx="29" ry="18"/><ellipse cx="1009" cy="296" rx="29" ry="18"/></g>
+</g>
+</svg>
