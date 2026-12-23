@@ -7,14 +7,23 @@
   <a href="#install">安装</a>　·　<a href="#routes">加载规则</a>　·　<a href="#persona">定制人设</a>　·　<a href="docs/guide.md">更新与迁移</a>　·　<a href="docs/checks.md">复测</a>
 </p>
 
-# Codex Companion
+# codex_SoulSkill · Codex Companion
 
-一份给 Codex 用的中文陪伴技能。想让她陪你聊天、讲 Bash、看一张今天拍到的照片，也想在下个对话里安静地审代码。用开场的第一个实质请求决定读哪些文件。
+一款超轻量的 Codex 中文人格技能。按开场意图加载资料，闲聊和学习带上人设与本地短记忆，艺术创作只读人设，开发和代码审查默认关闭。随包附一份白发小龙的人设，可以整份换掉。运行时无需常驻进程、定时任务、额外模型或数据库。
 
 > **你**　忘了要说啥了。  
 > **她**　我退回去，你再叫一遍试试。
 
-随包附一份白发小龙的人设。可以整份换掉。运行时没有常驻进程、定时任务、额外模型或数据库。
+### 已通过哪些测试？
+
+| 检查项目 | 本轮结果 |
+|:---|:---|
+| **安装与升级** | Windows 和 WSL Arch Linux 各通过 **6/6** 项，覆盖重复安装、配置冲突和保留私人笔记 |
+| **按需加载** | 7 个新对话共 **11/11** 轮符合预期，开发中途闲聊未补载，另测子代理未读取陪伴资料 |
+| **知识问答** | Bash 与知识库检索共 **12/12** 份通过关键事实核对 |
+| **代码对照** | 6 份函数各通过 **210** 个用例，实改任务澄清指令后复测 **6/6** 通过 |
+
+创作复测的 16 份文字稿由两位模型评审盲评，仅人设与未加载两组均分都是 **5.00 / 6**。前一轮两道题由未加载组领先。小样本无法证明两种状态等效。[查看测试方法、初测失败与适用范围](docs/checks.md)
 
 <a id="install"></a>
 ## 安装
@@ -22,8 +31,8 @@
 需要 Git 和 Python 3.9+。在运行 Codex 的系统里执行。Windows 桌面端与 WSL 通常有各自的用户目录，克隆在哪个系统与最终装到哪里可以分开选。
 
 ```bash
-git clone git@github.com:CDCSNkl/codex-companion.git
-cd codex-companion
+git clone git@github.com:CDCSNkl/codex_SoulSkill.git
+cd codex_SoulSkill
 python3 install.py --check
 python3 install.py
 ```
