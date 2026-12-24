@@ -70,11 +70,11 @@ Windows PowerShell 可将 `python3` 换成 `python` 或 `py -3`。仓库为私�
 |---|---|
 | [SKILL.md](skills/companion/SKILL.md) | 命中时确认加载范围和笔记规则 |
 | [references/SOUL.md](skills/companion/references/SOUL.md) | 说话方式、偏好和示例 |
-| `memory/CORE.md` | 长期约定，最多 8 条 |
-| `memory/RECENT.md` | 近期未完的话题，最多 4 条 |
-| `memory/EPISODES.md` | 首次需要才创建，按具体往事检索 |
+| `memory/CORE.md` | 长期偏好与约定，最多 20 条，约 1200 字 |
+| `memory/RECENT.md` | 未完话题和以后想做的事，最多 10 条，约 800 字 |
+| `memory/EPISODES.md` | 首次需要才创建，每件事限 200 字，按线索最多取 4 条 |
 
-笔记在本地安装目录初始化。明确要求记住或更正时立即处理。已敲定的下次安排和难复原的共同经历，趁话题收尾记一行。其他变化等自然停顿或告别再合并。直接关窗可能来不及保存。
+日常开场只读前两份笔记。聊到具体往事才按线索查找。稳定的喜好、共同的小梗和以后想做的事，可以在话题收尾或告别时自然记下。明确要求记住、更正或忘记时及时处理。直接关窗或挂断可能来不及保存。[笔记如何整理](docs/guide.md#notes) · [容量与开销对照](docs/checks.md#notes)
 
 **可选的长聊提醒**　Codex 压缩上下文后，可以提醒已完整加载的主对话检查遗漏。默认关闭，没有定时器。其他 Agent 可以单独复用人设、笔记和开场规则。[启用方法与跨端边界](docs/guide.md#compact)
 
